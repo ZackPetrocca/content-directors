@@ -1,3 +1,23 @@
+# Client data stays out of git (Origin data rule, 2026-12-04)
+# Already-tracked files are not affected. To add a new one on purpose: git add -f <file>
+*.csv
+exports/
+data/raw/
+*.sqlite
+.env*
+# Other export and database formats
+*.xlsx
+*.xls
+*.sqlite3
+*.db
+_to_delete/
+# Still allowed: example env files and fake sample data
+!.env.example
+!.env.*.example
+!**/samples/**
+!**/fixtures/**
+# End of the client data block. The repo's own rules below take precedence.
+
 about-me.md
 brand-voice.md
 rulings/
